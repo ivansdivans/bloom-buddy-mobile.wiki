@@ -1,5 +1,5 @@
 # Requirements
-## Version 0
+## MVP
 ### First-time usage (FTU)
 - A user get a first-time-usage walkthrough of the application.
    - The FTU tells the user about all core features currently implemented in the app.
@@ -33,6 +33,7 @@
 
 ### Plants
 - A user can add a plant to their household by uploading an image of it. 
+   - The app will generate its data by using image classification.
 - A user can add a plant to their household by manually inputting its data.
 - A user can add a plant to their household by searching for it.
   - Plants can be search for by name.
