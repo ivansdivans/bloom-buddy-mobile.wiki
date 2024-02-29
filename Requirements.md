@@ -60,8 +60,8 @@
    - The days in the care schedule are colored from red to green, based on care-taking progress.
 - A user can check and uncheck to-do items on the daily care-taking list.
 - A user is prompted "How is your plant doing?" after each week of taking care of a plant on a per-plant basis. 
-   - The user is prompted to edit all the plant's properties.
-   - The care schedule is updated when actual data differs from stored data.
+   - The user is prompted to edit the plant's health status.
+   - The care schedule is updated when actual health status differs from stored health status.
 
 ## Future requirements
 ### Account management
