@@ -35,7 +35,7 @@
 - A user can add a plant to their household by uploading or taking an image of it. 
    - The user can add a plant with an image-taking view.
       - The image-taking view provides feedback on how to position the camera on-screen.
-   - The app will generate its data by using image classification.
+   - The app will derive its data by using image classification.
 - A user can add a plant to their household by manually inputting its data.
 - A plant holds the following data: 
    - Common name.
