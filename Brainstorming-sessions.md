@@ -30,7 +30,7 @@ No one likes cable management, and it often gets rushed in construction. We can 
 - Adapt app icon for visionOS https://www.createwithswift.com/adapting-your-app-icon-to-visionos/?utm_campaign=SwiftlyRush%2BMonthly&utm_medium=email&utm_source=SwiftlyRush_Monthly_97
 - Blogpost about making good UI for VisionOS app https://www.createwithswift.com/ensuring-interface-legibility-and-contrast-in-visionos/?utm_source=swiftlee&utm_medium=swiftlee_weekly&utm_campaign=issue_206 
 
-## Choosing pet-project
+# Choosing pet-project
 
 Ivans Top3 cool ideas
 1. Automated house plant maintenance (3)
