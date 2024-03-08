@@ -1,4 +1,4 @@
-## Ideas
+# Ideas
 
 Idea 1 - Buys from local farmers (7)
 Mobile app for local farmers to sell their goods and people order a delivery of fresh farmer goods. 
@@ -21,7 +21,7 @@ Mobile application to plan multiple appointments with contractors -> user enters
 Idea 6 - Intelligent (electrical) wiring app (2)
 No one likes cable management, and it often gets rushed in construction. We can make an app where you take a picture and drag and drop outlets or sockets and pre-existing wiring, and it generates the most efficient wiring setup for the requirements. Could also adapt this to work with other interfaces such as building computers or doing DIY electronics projects.
 
-## Other notes
+# Other notes
 - AI APIs --> Both Azure and AWS have pre-trained model APIs available that are ready to use. There are ready-to-use pre-trained and trainable models available for multiple programming languages (but they're often best used in or aimed at Python) like TensorFlow (https://www.tensorflow.org/) and PyTorch (https://pytorch.org/). 
 - Idea: we could implement a simplistic microservices architecture for backend (extremely popular architecture for web application backends: https://microservices.io/patterns/microservices.html). OpenAI (company that made and owns ChatGPT) has an API. 
 - For future pet-projects think about VR app
@@ -53,13 +53,13 @@ Daan top3 doable ideas
 2. Buys from local farmers (2)
 3. Wine authenticity (1)
 
-## Decision 
+# Decision 
 
 Round 1 pet project ==> Automated house plant maintenance
 
 Round 2 pet project ==> consider VR and spacious planning ideas (wiring, greenhouse)
 
-## Next steps
+# Next steps
 
 Automated house plant maintenance
 - What will be our MVP?
@@ -82,7 +82,7 @@ MVP-CV: user uploads image, classification model classifies plant -> proper care
 Let's go computer vision route. Interesting twist could be using your own iPhone on a tripod to monitor plant. We can train model to recognise one plant, something popular here in NL (e.g. pannenkoekenplant). Would be cool if model can identify when watering activity happens. 
 MVP could be onboarding screen - choose area where you live, choose how sunny your apartment is, choose on which side the plant is located (north-west-south-east), guide to set your iphone on a tripod. Then plant monitoring screen where we can show plant care metrics OR like a calendar where days are marked with red-orange-green depending on how plan is doing. There should be settings screen, where you can change onboarding settings. And it should have notification functionality - to remind watering or other actions.
 
-## Requirements
+# Requirements
 
 1) User onboarding
 2) Uploading of image
